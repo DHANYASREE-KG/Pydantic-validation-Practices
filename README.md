@@ -115,12 +115,10 @@ pip install pydantic
 
 ```
 
-## 🎓 Learning Outcome
+🎓 Learning Outcome
 
 By completing these topics, I aim to gain practical knowledge of Pydantic and understand how to validate, structure, and manage data efficiently in Python applications.
 
----
+Learning by Doing | Python | Pydantic V2 🐍
 
-**Learning by Doing | Python | Pydantic V2** 🐍
-
-**Keep Learning. Keep Practicing. Keep Growing! 🚀**
+Keep Learning. Keep Practicing. Keep Growing! 🚀
